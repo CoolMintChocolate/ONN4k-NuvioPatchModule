@@ -1,7 +1,7 @@
 # onn 4K Pro Nuvio DV FEL
 
 **Dolby Vision profile 7 FEL in Nuvio's built-in player on the onn 4K Pro (2nd gen).** This is a Magisk
-module with a Zygisk library. It loads only into `com.nuvio.app` (Play Store), `com.nuvio.tv` (GitHub build) and their debug variants and makes Nuvio's
+module with a Zygisk library. It loads only into `com.nuvio.app` (Play Store), `com.nuvio.tv` (GitHub build), their debug variants and `com.nuvio.tv.launcher` ([Nuvio TV Launcher](https://github.com/Br0ck25/NuvioTVLauncher)), and makes Nuvio's
 built-in ExoPlayer feed the Dolby Vision enhancement layer to the box, the same way Kodi FEL does, so UHD Blu-ray FEL
 remuxes play with the base layer and enhancement layer composed.
 
