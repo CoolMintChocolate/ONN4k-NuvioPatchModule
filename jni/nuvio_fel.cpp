@@ -38,9 +38,10 @@
 #define LOGW(...) __android_log_print(ANDROID_LOG_WARN, TAG, __VA_ARGS__)
 #define LOGE(...) __android_log_print(ANDROID_LOG_ERROR, TAG, __VA_ARGS__)
 
-// Nuvio: Play Store build, GitHub "full" build, and their debug variants.
+// Nuvio: Play Store build, GitHub "full" build, their debug variants, and the Nuvio TV Launcher fork.
 static const char* const kTargetPackages[] = {"com.nuvio.app", "com.nuvio.tv", "com.nuvio.appdebug",
-                                              "com.nuviodebug.com", "com.nuvio.tv.debug"};
+                                              "com.nuviodebug.com", "com.nuvio.tv.debug",
+                                              "com.nuvio.tv.launcher"};
 static const char* kLibName = "libdvfelplay.so";
 
 // ---- libdvfelplay API (include/dvfelplay.h, API version 1), resolved with dlsym ----
